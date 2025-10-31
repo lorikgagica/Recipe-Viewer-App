@@ -1,0 +1,20 @@
+Pancakes
+Ingredients: flour, eggs, milk, sugar, baking powder
+Instructions: bake
+
+Omelette
+Ingredients: eggs, salt, pepper, butter
+Instructions: Instruction: Use the fork
+
+Tomato Pasta
+Ingredients: dried pasta, tomatoes, garlic, olive oil, salt
+Instructions: Mix
+
+Grilled Cheese Sandwich
+Ingredients: bread, cheese, butter
+Instructions: Mix
+
+Orange Juice
+Ingredients: oranges
+Instructions: Press the oranges in a bottle or a glass
+
